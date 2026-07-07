@@ -1,0 +1,18 @@
+# Archivos de compilación
+bin/
+obj/
+
+# Archivos específicos de usuario de Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Archivos de Visual Studio
+.vs/
+.vscode/
+bin/
+obj/
+
+PROYECTO-DE-T3/
